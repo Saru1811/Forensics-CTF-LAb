@@ -1,0 +1,38 @@
+# Binary Digits — picoCTF 2026 (Forensics)
+
+
+## Challenge Info
+* **Platform:** CyLab Security Academy (picoCTF 2026)
+* **Category:**  Digital Forensics
+* **Difficulty:** Easy
+* **Author:** Yahaya Meddy
+* **Tools Used:** CyberChef
+
+---
+
+## Challenge Description
+> "This file doesn't look like much... just a bunch of 1s and 0s. But maybe it's not just random noise. Can you recover anything meaningful from this?"
+
+The challenge provides a downloadable file containing raw binary digits (`0`s and `1`s).
+
+---
+
+## Solution Steps
+
+### 1. Initial Analysis
+After downloading and inspecting the challenge file, it contained a long sequence of `1`s and `0`s—clearly indicating **binary-encoded data** rather than random noise.
+
+### 2. Decoding with CyberChef
+Since this is a pure encoding/decoding forensics challenge, I used **CyberChef** to quickly convert the binary stream into readable text:
+
+1. Open [CyberChef](https://gchq.github.io/CyberChef/).
+2. Load the downloaded challenge file into **Input**.
+3. Add **`From Binary`** to convert the bit stream into raw bytes.
+4. Add **`Render Image`** next in the recipe so the decoded bytes render as an image, revealing the flag.
+
+
+---
+
+## Flag
+```text
+picoCTF{REDACTED}
